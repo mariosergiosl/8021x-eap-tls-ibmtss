@@ -1,0 +1,2 @@
+# Material that must not be published (kept in a private <project>-internal repository).
+/internal/
